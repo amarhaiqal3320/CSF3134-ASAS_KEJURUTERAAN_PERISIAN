@@ -7,4 +7,4 @@
 - Prioritize high traffic or emergency issues
 
 # Non-Functional Requirements /
-- 
+- The delay time is depending on the incident (2-5 days)
