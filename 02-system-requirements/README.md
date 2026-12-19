@@ -55,4 +55,3 @@
 2. **File Formats:** Allowed image formats are restricted to `JPG`, `JPEG`, and `PNG`.
 3. **Authentication:** Valid UMT institutional credentials are required for access.
 4. **Public Announcements (`INT-01-Q3`):** Public or media-facing announcements require SOP confirmation from the Chancellor.
-5. **Visibility Exclusion (`INT-01-Q7`):** An interactive campus map displaying active or resolved hazards is excluded from the **UR-01** interface.
