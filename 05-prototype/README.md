@@ -1,6 +1,9 @@
 # Snap & Fix UMT
 
-Interactive campus safety & hazard reporting web prototype for PKKPU UMT (CSF3134).
+Interactive campus safety & hazard reporting web prototype for PKKPU UMT (CSF3143).
+
+## Live Preview
+- https://2802875.playcode.site/
 
 ## Portals
 Append one of the routes below to the deployed app URL:
