@@ -46,7 +46,6 @@
 | **NFR-04** | **Reliability & Availability** | 99% uptime with automated daily database and media backups. |
 | **NFR-05** | **Compatibility** | Full support for Chrome, Safari, Edge, Android, and iOS viewports. |
 | **NFR-06** | **Maintainability** | Modular architecture documented with ERD, Use Case, and Activity diagrams. |
-| **NFR-07** | **Privacy & Information Control** | Strict RBAC/query scoping preventing **UR-01** access to campus-wide active or resolved hazard logs/maps. |
 
 ---
 
