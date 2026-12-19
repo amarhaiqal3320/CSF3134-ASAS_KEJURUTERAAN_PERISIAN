@@ -1,7 +1,7 @@
-text
+```text
 START
     DISPLAY "UMT Snap & Fix Login Screen"
-    INPUT  umtEmail, password
+    INPUT umtEmail, password
     IF umtEmail IS EMPTY OR password IS EMPTY THEN
         DISPLAY "Error: Email and password are required."
         RETURN
@@ -20,3 +20,4 @@ START
         DISPLAY "Error: Invalid UMT credentials. Please try again."
     ENDIF
 END
+```
