@@ -40,9 +40,6 @@ Raw interview record collected to validate requirements for **Snap & Fix: UMT Ca
 **Q6. Should students/staff be allowed to cast a supporting vote on hazard reports to highlight issues such as high-traffic or emergency situations?**
 > Yes. It would be very helpful for the university's security department in prioritizing a response.
 
-**Q7. Should students/staff be able to view an interactive campus map or notifications that display both active hazards and hazards that have already been addressed?**
-> No. Students or staff do not need to view hazards that are currently active or have already been addressed.
-
 ---
 
 ### Key Takeaways & Requirement Mapping
