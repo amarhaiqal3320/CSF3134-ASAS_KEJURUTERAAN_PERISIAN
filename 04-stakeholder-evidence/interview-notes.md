@@ -55,7 +55,6 @@ Raw interview record collected to validate requirements for **Snap & Fix: UMT Ca
 | **INT-01-Q4** | Auto-route reports to Maintenance by campus zone so Admins can select important cases faster. | `FR-13` (Automated Location-Based Routing), `FR-14`, `UR-03` |
 | **INT-01-Q5** | Unconditional rewards risk fake reports; grant rewards only after verification. | `FR-12` (verification gate), `FR-19` (Verification-Gated Reward System) |
 | **INT-01-Q6** | Supporting votes help UMT Security prioritize high-traffic or emergency hazards. | `FR-18` (Supporting Vote), `FR-11` (sorted by votes), `FR-14` (vote indicators) |
-| **INT-01-Q7** | Students/staff should not view active or resolved hazards on a campus map or public list. | `FR-08` (personal history only), `2.4` #5 (Visibility Exclusion) |
 
 > **Design Note (`INT-01-Q6` vs. `INT-01-Q7`):** While `FR-18` supports urgency voting, `FR-08` and `2.4` #5 exclude any campus-wide active/resolved hazard map or detailed list from the `UR-01` interface. Urgency voting is limited to restricted prompts so both requirements remain aligned.
 
@@ -68,6 +67,5 @@ Raw interview record collected to validate requirements for **Snap & Fix: UMT Ca
 | **Modified** | `FR-11` | Basic filterable report queue sorted by time and risk level. | Expanded to campus-wide bird's-eye view sorted by risk level, votes, and time (`INT-01-Q1`, `Q2`, `Q6`). |
 | **Modified** | `FR-13` | Manual Admin assignment of Maintenance tasks. | Automated location-based routing by campus zone with Admin override and reassignment (`INT-01-Q4`). |
 | **Modified** | `FR-16`, `2.4` #4 | Direct Admin broadcast of urgent safety alerts. | Gated behind SOP and Chancellor approval controls prior to release (`INT-01-Q3`). |
-| **Restricted** | `FR-08`, `2.4` #5 | Personal report history list without explicit map restriction. | Explicitly limited to logged-in user's own reports; interactive active/resolved hazard map excluded (`INT-01-Q7`). |
 | **Added** | `FR-18` | Not included in initial draft. | Added Supporting Vote (Urgency Flag) to aid Security prioritization (`INT-01-Q6`). |
 | **Added / Gated** | `FR-19`, `FR-12` | No reward mechanism in initial draft. | Added reward eligibility only after Admin verification to deter fake reports (`INT-01-Q5`). |
