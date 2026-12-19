@@ -1,5 +1,4 @@
-Pseudocode files go here
-
+text
 START
     DISPLAY "UMT Snap & Fix Login Screen"
     INPUT  umtEmail, password
