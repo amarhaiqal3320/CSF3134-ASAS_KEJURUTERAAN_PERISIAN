@@ -4,10 +4,10 @@ Session: 2026/2027 (SEM 1) | Programme: Bachelor Science Computer with Informati
 ## Team Members and Roles
 | Name | Matric no. | GitHub Username | Role |
 | :--- | :--- | :--- | :--- |
-| Amar Haiqal Bin Shaiful Rizal | S88338 | amarhaiqal3320 | Stakeholder evidence |
-| Ahmad Irham Al-Haridhi Bin Zaidi | S88478 | ImYakuza | Requirements |
-| Mohamad Zul Nabil Bin Fazil Hamid (Leader) | S88277 | zulnabil857-dev | System requirement |
-| Fernando Matthew Ling | S88617 | frendoling33-droid | System design |
+| Amar Haiqal Bin Shaiful Rizal | S88338 | amarhaiqal3320 | Stakeholder Evidence |
+| Ahmad Irham Al-Haridhi Bin Zaidi | S88478 | ImYakuza | System Requirements |
+| Mohamad Zul Nabil Bin Fazil Hamid (Leader) | S88277 | zulnabil857-dev | Report, System Design |
+| Fernando Matthew Ling | S88617 | frendoling33-droid | System Design |
 
 ## Folder and Task Guide
 - '/introduction' - System background and purpose
