@@ -38,19 +38,18 @@ Raw interview records collected to validate requirements for **Snap & Fix: UMT C
 **Q6. Should students/staff be allowed to cast a supporting vote on hazard reports, in order to highlight issues such as high traffic or emergency situations?**
 > `[Yes, it would be very helpful for the university's security department in providing a response.]`
 
-**Q7. Should students/staff be able to view an interactive campus map or notifications that display both active hazards and hazards that have already been addressed?**
-> `[No, students or staff do not need to view hazards that are currently active or have already been addressed.]`
 
 ### Key Takeaways & Requirement Mapping
 | Finding | Summary of Interviewee Point | Impact on Requirements (`FR` / `NFR`) |
 | :--- | :--- | :--- |
-| `[e.g., INT-01-Q5]` | `[Should students/staff be allowed to cast a supporting vote on hazard reports, in order to highlight issues such as high traffic or emergency situations?]` | `[e.g., Confirms FR-04, FR-05 / Add new FR / Edit FR-12]` |
-| `[e.g., INT-01-B]` | `[Real pain point or suggestion]` | `[e.g., Confirms FR-15 / Adjust NFR-01]` |
-| `[e.g., INT-01-C]` | `[Real pain point or suggestion]` | `[e.g., Confirms FR-16, FR-17]` |
+| `[e.g., INT-01-Q5]` | `Staff need a bird's-eye view covering all UMT areas and a way to review/prioritize urgent cases before acting (Q1, Q2).]` | `[Strengthens `FR-05` (zone coverage) and `FR-11` (Admin queue overview & priority sorting).]` |
+| `[e.g., INT-01-B]` | `[Reporting must remain student-oriented (Q2).]` | `[Supports `NFR-02` (simple 4-step mobile-first submission).]` |
+| `[e.g., INT-01-C]` | `[Public announcements require SOP approval from top management due to risk of information manipulation (Q3).]` | `[**Modify `FR-16`** — add approval/SOP safeguard or restrict broadcasts to authorized, pre-approved notices only.]` |
+| `[e.g., INT-01-C]` | `[Auto-routing reports to the Maintenance Unit by campus location helps Admins triage important cases faster (Q4).]` | `[**Modify `FR-13`** — add automatic zone-based routing suggestion/assignment to the relevant Maintenance Unit.]` |
+| `[e.g., INT-01-C]` | `[Unconditional rewards cause fake reports; rewards should only be given after verification (Q5).]` | `[Add to **Constraints / Future Enhancements** (do not implement reward-on-submission; verified-only policy).]` |
+| `[e.g., INT-01-C]` | `[Supporting votes help UMT Security prioritize high-traffic or emergency hazards (Q6).]` | `[**Potential New `FR`** — Upvote / Support Priority]` |
 
 ---
-
-## INT-02: `[Stakeholder Role / Unit]`
 
 *(Copy the exact `INT-01` block above for each additional interview—aim for at least 2–3 distinct interviews if possible.)*
 
