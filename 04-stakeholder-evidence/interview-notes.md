@@ -14,7 +14,7 @@ Raw interview record collected to validate requirements for **Snap & Fix: UMT Ca
 * **Date & Time:** 18 November 2026, 4:15 PM
 * **Venue / Platform:** Face-to-face, Kompleks Makmal, UMT
 * **Interviewer:** Fernando Matthew Ling (`S88617`)
-* **Interviewee:** Noralizna Binti Abdul Aziz *(confirm consent to display full name publicly; otherwise replace with "Staff Representative")*
+* **Interviewee:** Norazlina Binti Abdul Aziz *(confirm consent to display full name publicly; otherwise replace with "Staff Representative")*
 * **Role / Unit:** UMT Safety Staff — Pusat Keselamatan dan Kesihatan Pekerjaan Universiti
 * **Consent:** Notes recorded for academic documentation *(confirm approval)* | Photo permitted: No
 * **Supporting Proof:** Written notes only (no photo per interviewee request)
