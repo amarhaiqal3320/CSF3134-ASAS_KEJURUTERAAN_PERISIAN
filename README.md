@@ -10,7 +10,10 @@ Session: 2026/2027 (SEM 1) | Programme: Bachelor Science Computer with Informati
 | Fernando Matthew Ling | S88617 | frendoling33-droid | System Design |
 
 ## Folder and Task Guide
-- '/introduction' - System background and purpose
-- '/requirements' - A few functional requirements
-- '/designerProgram' - Adjusting and maintaining the program
-- '/report' - Final PDF report
+- [`/Project Background`](./01-project-background) - System background and purpose
+- [`/Requirements`](./02-system-requirements) - A few functional and non functional requirements
+- [`/Prototype`](./prototype) - Prototype of the product
+- [`System Design`](./03-system-design) - UML diagram and method
+- [`/Stakeholder`](./04-stakeholder-evidence) - Stakeholder testimony
+- [`/Pseudocode`](./Pseudocode) - Project Pseudocode
+- [`/Report`](./Report) - Milestone I, II and Final Report
